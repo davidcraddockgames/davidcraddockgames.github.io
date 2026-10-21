@@ -206,7 +206,7 @@ Currently these are the consoles I have hooked up. They are all 'PAL' unless oth
 
 - **Sega Megadrive II (region unlocked)** with 2x official 3 button controllers, 2x official 6 button controllers and 2x Master system controllers, and an Mega Everdrive x5 cart with ALL released Megadrive/Genesis games AND all Master System games available.
 - **Sega Dreamcast** with 3x official DC controllers, 2x VMUs and 1x third-party memory pack
-- **Sony PS1** with XStation and Memcard Pro
+- **Sony PS1** with XStation and Memcard Pro and PSOne Dualshock controller + second standard PS1 controller
 - **Fat Sony PS2** with 2x official PS2 controllers, and 1 x official PS1 controller, and 2x Guitar Hero PS2 Controllers. I also have a 6TB drive in it with ALL released PS2 NTSC and PAL English games available.
 - **Sony PS3** with 1x official PS3 controller
 - **Sony PS4** with 2x official PS4 controllers
