@@ -1,0 +1,158 @@
+📝 Summary
+---------------------
+🔍 Total..........979
+🔗 Unique.........325
+✅ Successful.....878
+⏳ Timeouts.........0
+🔀 Redirected......89
+👻 Excluded.........2
+❓ Unknown..........0
+🚫 Errors..........99
+⛔ Unsupported.....99
+
+Errors in /site/404.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:944) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 1:785) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 1:872) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-32x32.png --> http://localhost:1313/favicon-32x32.png
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:1012) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/safari-pinned-tab.svg --> http://localhost:1313/safari-pinned-tab.svg
+
+Errors in /site/batsugun/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 2:575) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 2:416) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 2:503) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 2:643) | Error (cached)
+
+Errors in /site/categories/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:939) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 1:780) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 1:867) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:1007) | Error (cached)
+
+Errors in /site/console-soft-modded-collection/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 3:800) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 3:641) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 3:728) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-32x32.png --> http://localhost:1313/favicon-32x32.png
+[404] http://localhost:1313/safari-pinned-tab.svg (at 3:868) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/safari-pinned-tab.svg --> http://localhost:1313/safari-pinned-tab.svg
+
+Errors in /site/epoch-light-gun-game-review/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 5:736) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 5:577) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 5:664) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 5:804) | Error (cached)
+
+Errors in /site/gaming-collection-philosophy/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 3:659) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 3:500) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 3:587) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 3:727) | Error (cached)
+
+Errors in /site/gunstar-heroes/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 4:637) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 4:478) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 4:565) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 4:705) | Error (cached)
+
+Errors in /site/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:931) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 1:772) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:859) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:999) | Error (cached)
+
+Errors in /site/latest-console-collection-sept-26/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 68:483) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 68:324) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 68:411) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 68:551) | Error (cached)
+
+Errors in /site/mad-dog-mcree-sinden-pc/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 17:609) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 17:450) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 17:537) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 17:677) | Error (cached)
+
+Errors in /site/negative-gamers-annoy-me/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:1654) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 1:1495) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 1:1582) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-32x32.png --> http://localhost:1313/favicon-32x32.png
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:1722) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/safari-pinned-tab.svg --> http://localhost:1313/safari-pinned-tab.svg
+
+Errors in /site/neo-geo-setup/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 3:709) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 3:550) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 3:637) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 3:777) | Error (cached)
+
+Errors in /site/new-gaming-blog/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 3:555) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 3:396) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 3:483) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 3:623) | Error (cached)
+
+Errors in /site/nier-automata/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 11:624) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/apple-touch-icon.png --> http://localhost:1313/apple-touch-icon.png
+[404] http://localhost:1313/favicon-16x16.png (at 11:465) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-16x16.png --> http://localhost:1313/favicon-16x16.png
+[404] http://localhost:1313/favicon-32x32.png (at 11:552) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/favicon-32x32.png --> http://localhost:1313/favicon-32x32.png
+[404] http://localhost:1313/safari-pinned-tab.svg (at 11:692) | Rejected status code: 404 Not Found | Remaps: http://localhost:1313/safari-pinned-tab.svg --> http://localhost:1313/safari-pinned-tab.svg
+
+Errors in /site/page/2/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:931) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 1:772) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:859) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:999) | Error (cached)
+
+Errors in /site/pages/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:937) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 1:778) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:865) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:1005) | Error (cached)
+
+Errors in /site/posts/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:937) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 1:778) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:865) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:1005) | Error (cached)
+
+Errors in /site/posts/page/2/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:937) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 1:778) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:865) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:1005) | Error (cached)
+
+Errors in /site/posts/xeno-crisis/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 6:674) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 6:515) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 6:602) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 6:742) | Error (cached)
+
+Errors in /site/retro-console-collection-update-2026/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 5:590) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 5:431) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 5:518) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 5:658) | Error (cached)
+
+Errors in /site/series/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:931) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 1:772) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:859) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:999) | Error (cached)
+
+Errors in /site/Setup/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 56:483) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 56:324) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 56:411) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 56:551) | Error (cached)
+[404] https://kaicolabs.com/product/kaico-edition-open-source-scan-converter-ossc/ (at 183:7000) | Rejected status code: 404 Not Found | Followed 1 redirect. Redirects: https://kaicolabs.com/product/kaico-edition-open-source-scan-converter-ossc/ --[301]--> https://www.kaicolabs.com/product/kaico-edition-open-source-scan-converter-ossc
+[404] https://marseilleinc.com/products/buy-mclassic (at 185:267) | Rejected status code: 404 Not Found
+
+Errors in /site/tags/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 1:927) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 1:768) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 1:855) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 1:995) | Error (cached)
+
+Errors in /site/time-crisis-2-1-player-sinden/index.html
+[404] http://localhost:1313/apple-touch-icon.png (at 2:603) | Error (cached)
+[404] http://localhost:1313/favicon-16x16.png (at 2:444) | Error (cached)
+[404] http://localhost:1313/favicon-32x32.png (at 2:531) | Error (cached)
+[404] http://localhost:1313/safari-pinned-tab.svg (at 2:671) | Error (cached)
+[ERROR] https://mega.nz/folder/IiMzQTzR#yf8BWqult3kILq6dVPp4ZQ (at 28:872) | Cannot find fragment
