@@ -1,0 +1,1 @@
+/home/david/davidcraddockgames.github.io/hugo-site/buildscripts/default-post-template.md
